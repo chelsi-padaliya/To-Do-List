@@ -1,5 +1,5 @@
 import "./globals.css";
-import Providers from "@/app/api/providers";
+import Providers from "./api/providers";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

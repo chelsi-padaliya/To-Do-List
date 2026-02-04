@@ -21,5 +21,6 @@ export async function connectDB() {
     console.log("MongoDB connected with Mongoose");
   } catch (error) {
     console.error("Error connecting to MongoDB:", error);
+    throw error;
   }
 }
